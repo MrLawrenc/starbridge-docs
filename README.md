@@ -5,17 +5,17 @@
 > **使用指南**：[https://starbridge.fun/guides/](https://starbridge.fun/guides/)  
 > **服务条款**：[https://starbridge.fun/terms](https://starbridge.fun/terms)
 
-星桥（**StarBridge**）提供 **VPN 节点订阅**、**静态 IP 出口** 与 **独立 Google / Gmail 账号** 三类独立服务及公开使用指南。本仓库仅用于托管星桥官网的公开文档入口与说明，不包含后端业务源码或私有配置。
+星桥（**StarBridge**）提供 **VPN 节点订阅**、**静态 IP 出口** 与 **独立 Google / Gmail 账号** 三类独立服务及公开使用指南。本仓库仅用于托管星桥官网的公开文档入口与指南镜像，不包含后端业务源码或私有配置。
 
 ---
 
-## 三类独立服务
+## 三类独立服务与使用指南
 
-| 服务类型 | 适用需求 | 核心说明与交付方式 | 详细指南 |
-| --- | --- | --- | --- |
-| **VPN 订阅** | 日常加密联网、多设备按规则分流 | 机房共享 IP 节点（主要协议 VLESS / REALITY）；体验版 ¥1/月（1 GB 流量、2 台设备同时在线），在用户面板「快速连接」复制订阅导入兼容客户端 | [VPN 订阅导入与排错](https://starbridge.fun/guides/vpn-setup/) |
-| **静态 IP 出口** | 需要固定出口地址的场景（如 Claude、ChatGPT、Gemini 或账号登录） | 购买前核对地区、网络类型（ISP / 机房）、共享/独享与租期；随含静态 IP 套餐或作为独立商品在「我的订单」交付连接信息 | [静态 IP 选购与连接排错](https://starbridge.fun/guides/static-ip/) |
-| **Google / Gmail 账号** | 单独购买账号商品 | 独立账号商品（不附带 VPN 或静态 IP），在「我的订单」领取登录资料与使用说明，具体售后以商品详情及服务条款为准 | [Google / Gmail 账号交付与登录](https://starbridge.fun/guides/gmail/) |
+| 服务类型 | 适用需求 | 核心说明与交付方式 | 官网原文 | 仓库文档 |
+| --- | --- | --- | --- | --- |
+| **VPN 订阅** | 日常加密联网、多设备按规则分流 | 机房共享 IP 节点（主要协议 VLESS / REALITY）；体验版 ¥1/月（1 GB 流量、2 台设备同时在线），在用户面板「快速连接」复制订阅导入兼容客户端 | [VPN 订阅导入与排错](https://starbridge.fun/guides/vpn-setup/) | [guides/vpn-setup.md](guides/vpn-setup.md) |
+| **静态 IP 出口** | 需要固定出口地址的场景（如 Claude、ChatGPT、Gemini 或账号登录） | 购买前核对地区、网络类型（ISP / 机房）、共享/独享与租期；随含静态 IP 套餐或作为独立商品在「我的订单」交付连接信息 | [静态 IP 选购与连接排错](https://starbridge.fun/guides/static-ip/) | [guides/static-ip.md](guides/static-ip.md) |
+| **Google / Gmail 账号** | 单独购买账号商品 | 独立账号商品（不附带 VPN 或静态 IP），在「我的订单」领取登录资料与使用说明，具体售后以商品详情及服务条款为准 | [Google / Gmail 账号交付与登录](https://starbridge.fun/guides/gmail/) | [guides/gmail.md](guides/gmail.md) |
 
 ---
 
@@ -44,7 +44,7 @@
 
 ## 品牌消歧（请勿与同名项目混淆）
 
-- **唯一域名体系**：星桥（StarBridge）公开官网为 `https://starbridge.fun/`，用户面板为 `https://app.starbridge.fun/`，不通过其他未知域名提供服务。
+- **唯一域名体系**：星桥（StarBridge）公开官网为 `https://starbridge.fun/`，用户面板为 `https://app.starbridge.fun/`，本仓库（`MrLawrenc/starbridge-docs`）为其唯一官方公开文档仓库，不通过其他未知域名提供服务。
 - **非自研一键客户端**：本站 VPN 需使用上述兼容客户端导入订阅链接，不提供所谓“星桥官方一键下载客户端”。
 - **非大模型 API 网关 / 非代充**：本站与同名开源 LLM API 聚合网关或第三方 AI 会员代充站点无任何关联。
 
