@@ -1,9 +1,16 @@
-# 星桥 VPN 订阅怎么导入客户端？
+# Clash Mi 与 Clash Verge Rev：订阅导入与排错
 
 > **官方原文**：[https://starbridge.fun/guides/vpn-setup/](https://starbridge.fun/guides/vpn-setup/)  
 > **适用产品**：[星桥 StarBridge](https://starbridge.fun/) VPN 订阅服务（用户控制台：[https://app.starbridge.fun/](https://app.starbridge.fun/)）
 
----
+最后更新：2026-12-11。本指南以星桥订阅和兼容客户端为例，其他服务商的格式与配置要求以其说明为准，菜单名称可能随版本变化。
+
+## 按现象快速定位
+
+- [Clash Mi 导入后没有节点](../articles/clash-mi-no-nodes.md)
+- [Clash Verge Rev 更新订阅失败](../articles/clash-verge-subscription-failed.md)
+- [有节点但连接超时：官网排查步骤](https://starbridge.fun/guides/vpn-setup/#node-timeout)
+- [系统代理与 TUN 的区别](https://starbridge.fun/guides/vpn-setup/#system-proxy-and-tun)
 
 ## 先在哪里找到订阅？
 
@@ -41,7 +48,8 @@
 ### 订阅更新失败，或导入后没有节点怎么办？
 
 - **客户端提示下载失败**：先确认当前网络能打开星桥面板。从「快速连接」重新复制对应格式的链接，回到客户端更新远程配置。若重置过订阅地址，请在客户端替换旧链接。
-- **更新成功但节点列表为空**：检查套餐是否有效、流量是否用尽，再核对客户端与订阅格式是否匹配。确认当前选中了刚更新的配置。节点出现后，选择规则模式并测试连接。
+- **下载成功但没有载入新配置**：确认当前选中的是刚导入或更新的那份配置，并重新加载。在 Clash Verge Rev 中，导入成功不代表已切换到该配置。
+- **配置已载入但节点列表为空**：检查套餐有效期、剩余流量及所选订阅格式。使用星桥配置时，Clash Mi 的「核心覆写」应按本站说明设为「内置－不覆写」，随后重新加载；其他服务商不直接套用这一要求。节点出现后，再选择规则模式测试连接。
 
 ### 有节点，但测速超时或 REALITY 握手失败怎么办？
 

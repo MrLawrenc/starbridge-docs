@@ -1,9 +1,9 @@
-# Google / Gmail 账号交付与登录指南
+# 星桥谷歌账号（Google / Gmail）交付与登录指南
 
 > **官方原文**：[https://starbridge.fun/guides/gmail/](https://starbridge.fun/guides/gmail/)  
 > **适用产品**：[星桥 StarBridge](https://starbridge.fun/) Google / Gmail 账号商品（商品页：[Google / Gmail 商品页](https://app.starbridge.fun/user/goods?category=gmail)）
 
----
+最后更新：2026-12-11。本文是星桥账号商品的交付与登录说明；第三方平台的身份核验与恢复由 Google 处理。
 
 ## 购买前在哪里看说明？
 
